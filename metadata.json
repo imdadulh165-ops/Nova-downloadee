@@ -1,0 +1,6 @@
+{
+  "name": "Nova Downloader",
+  "description": "Neon-glass music streaming, lyrics, movies & anime streaming, and media downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
